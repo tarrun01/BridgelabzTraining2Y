@@ -12,6 +12,7 @@ The `main` branch contains only this README as an index.
 - `Searching` - Linear/Binary Search + String/File assignment (16 programs)
 - `Recursion-and-backtracking` - Recursion + Backtracking assignment (directory size, word search, N-Queens)
 - [`Linked-List`](https://github.com/tarrun01/BridgelabzTraining2Y/tree/Linked-List) - Linked List assignment (9 programs)
+- [`Queues`](https://github.com/tarrun01/BridgelabzTraining2Y/tree/Queues) - Stacks, Queues, Hash Maps and Hash Functions assignment (10 programs)
 - `Practic-Problems` - basic Java programs
 - `workshop` - Library Management workshop
 
@@ -206,6 +207,27 @@ Linked-List/
                 ├── SocialMediaFriendConnections.java
                 ├── TextEditorUndoRedo.java
                 └── OnlineTicketReservationSystem.java
+```
+
+## Queues Branch
+
+```text
+Queues/
+├── README.md
+└── src/
+    └── com/
+        └── gla/
+            └── queues/
+                ├── QueueUsingStacks.java
+                ├── RecursiveStackSort.java
+                ├── StockSpan.java
+                ├── SlidingWindowMaximum.java
+                ├── CircularTour.java
+                ├── ZeroSumSubarrays.java
+                ├── PairWithGivenSum.java
+                ├── LongestConsecutiveSequence.java
+                ├── CustomHashMap.java
+                └── TwoSum.java
 ```
 
 ## Practic-Problems Branch
