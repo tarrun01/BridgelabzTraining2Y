@@ -11,6 +11,7 @@ The `main` branch contains only this README as an index.
 - `Sorting` - Sorting Algorithms assignment (7 programs)
 - `Searching` - Linear/Binary Search + String/File assignment (16 programs)
 - `Recursion-and-backtracking` - Recursion + Backtracking assignment (directory size, word search, N-Queens)
+- [`Linked-List`](https://github.com/tarrun01/BridgelabzTraining2Y/tree/Linked-List) - Linked List assignment (9 programs)
 - `Practic-Problems` - basic Java programs
 - `workshop` - Library Management workshop
 
@@ -185,6 +186,26 @@ Recursion-and-backtracking/
                 ├── DirectorySizeCalculator.java
                 ├── WordSearchBacktracking.java
                 └── NQueensOptimized.java
+```
+
+## Linked List Branch
+
+```text
+Linked-List/
+├── README.md
+└── src/
+    └── com/
+        └── gla/
+            └── linkedlist/
+                ├── StudentRecordManagement.java
+                ├── MovieManagementSystem.java
+                ├── TaskScheduler.java
+                ├── InventoryManagementSystem.java
+                ├── LibraryManagementSystem.java
+                ├── RoundRobinScheduling.java
+                ├── SocialMediaFriendConnections.java
+                ├── TextEditorUndoRedo.java
+                └── OnlineTicketReservationSystem.java
 ```
 
 ## Practic-Problems Branch
